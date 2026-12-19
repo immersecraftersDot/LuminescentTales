@@ -48,3 +48,6 @@ footer{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;paddin
 .grimorios{background:radial-gradient(800px 420px at 15% 0,rgba(195,155,255,.14),transparent)}
 .grimorios .lead{max-width:48rem}
 @media(max-width:900px){.game-grid{grid-template-columns:1fr}}
+.concept-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:1.2rem}
+.concept-grid .gallery-card img{aspect-ratio:9/16;object-fit:cover;object-position:top;image-rendering:auto}
+@media(max-width:900px){.concept-grid{grid-template-columns:1fr}}
