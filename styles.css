@@ -77,3 +77,25 @@ footer{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;paddin
 
 /* Nuevo diseño de Dot en la navegación */
 .brand{display:inline-flex;align-items:center;gap:.55rem}.brand img{width:42px;height:42px;object-fit:cover;border-radius:50%;border:1px solid rgba(94,230,221,.65);box-shadow:0 0 18px rgba(94,230,221,.22);background:#101b3a}
+
+/* Móvil: sin recortes ni scroll horizontal */
+html,body{max-width:100%;overflow-x:clip}
+img,video{max-width:100%}
+.dot-zero-card>img,.dot-zero-preview img,.gallery-card img{object-fit:contain}
+@media(max-width:700px){
+ .nav{position:static;flex-direction:column;align-items:stretch;gap:.55rem;padding:.65rem .8rem}
+ .brand{font-size:1.05rem}.brand img{width:34px;height:34px;flex:0 0 34px}
+ .nav nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.4rem;width:100%}
+ .nav nav a{display:flex;align-items:center;justify-content:center;min-height:42px;padding:.35rem .3rem;border:1px solid var(--line);border-radius:999px;text-align:center;font-family:Arial,sans-serif;font-size:.82rem;line-height:1.15;overflow-wrap:anywhere}
+ .section,.hero,.studio-hero{padding:2rem 1rem}
+ .hero,.split,.studio-hero,.dot-zero-hero,.game-grid,.product-grid,.grid,.pulses,.gallery-grid,.gallery-videos,.concept-grid,.guide-callout{grid-template-columns:minmax(0,1fr)!important;min-width:0}
+ h1{font-size:clamp(2.25rem,12vw,3.4rem)}h2{font-size:clamp(1.75rem,8.5vw,2.5rem)}.game-title{font-size:clamp(2.2rem,11vw,3.2rem)}
+ .lead{font-size:1.08rem}.actions{display:grid;grid-template-columns:1fr;width:100%}.button{display:flex;align-items:center;justify-content:center;min-height:48px;text-align:center;box-sizing:border-box}
+ .studio-emblem,.cover{width:100%;max-width:100%}
+ .game-card,.gallery-card,.gallery-video,.card,.dot-zero-preview{min-width:0;max-width:100%}
+ .game-card>img,.dot-zero-card>img,.gallery-card img,.gallery-wide img,.concept-grid .gallery-card img,.dot-zero-preview img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain;object-position:center;background:#050914}
+ .gallery-card figcaption,.gallery-video figcaption{padding:.9rem}
+ .subnav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.subnav a{display:flex;align-items:center;justify-content:center;min-height:44px;text-align:center}
+ footer{flex-direction:column;padding:1.5rem 1rem}
+}
+@media(max-width:380px){.nav nav{grid-template-columns:repeat(2,minmax(0,1fr))}.section,.hero,.studio-hero{padding-left:.8rem;padding-right:.8rem}}
