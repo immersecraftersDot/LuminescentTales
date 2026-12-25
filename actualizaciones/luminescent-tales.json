@@ -1,0 +1,20 @@
+{
+  "juego": "luminescent-tales",
+  "beta": "7.2",
+  "version_codigo": 60,
+  "aviso": "Icono nuevo con Dot ante la puerta sellada y los cinco Pulsos, y aviso de actualización dentro del juego. Dot sigue ayudándote con las mecánicas, sin spoilers.",
+  "android": {
+    "archivo": "luminescent-tales-7.2.apk",
+    "url": "https://serverdot.tail5b21c5.ts.net:10000/descargas/luminescent-tales-7.2.apk",
+    "bytes": 134207173,
+    "sha256": "0cbbfe599d5cb7d0af42efbf9376277462f58ed2a319441f5599402fb7a02b17"
+  },
+  "windows": {
+    "archivo": "luminescent-tales-7.2-windows.zip",
+    "url": "https://serverdot.tail5b21c5.ts.net:10000/descargas/luminescent-tales-7.2-windows.zip",
+    "bytes": 117154034,
+    "sha256": "9fe53f4e066d800a0b78281e74c8a865bb2fdcf9072e2c1aff2f5325b8878162"
+  },
+  "copyright": "© 2026 ImmerseCrafters. Todos los derechos reservados",
+  "fecha": "2026-12-25"
+}

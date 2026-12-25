@@ -106,3 +106,15 @@ img,video{max-width:100%}
 .titulo-con-icono{display:flex;align-items:center;gap:1.1rem;flex-wrap:wrap}
 .titulo-con-icono .game-title{margin:0}
 @media(max-width:700px){.app-icono{width:64px;height:64px}.app-icono.grande{width:96px;height:96px;border-radius:24px}.titulo-con-icono{gap:.8rem}}
+
+/* Novedades (autoactualizable desde los manifiestos de versión) */
+.novedades .lead{max-width:48rem}
+.novedades-lista{display:grid;gap:1.2rem;margin-top:2rem;max-width:56rem}
+.novedad-card{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:18px;padding:clamp(1.1rem,3vw,1.6rem);box-shadow:0 18px 40px rgba(0,0,0,.28);min-width:0;max-width:100%}
+.novedad-cab{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;flex-wrap:wrap}
+.novedad-cab h2{font-size:clamp(1.6rem,4vw,2.2rem);margin:.1rem 0 0;overflow-wrap:anywhere}
+.novedad-version{font-family:Arial,sans-serif;font-weight:bold;color:#241a05;background:var(--gold);border-radius:999px;padding:.35rem .9rem;white-space:nowrap}
+.novedad-fecha{color:var(--gold);font-family:Arial,sans-serif;font-size:.9rem;margin:.6rem 0 0}
+.novedad-notas{color:var(--muted);margin:.6rem 0 0;overflow-wrap:anywhere}
+.novedad-acciones{margin:1.1rem 0 0}
+@media(max-width:700px){.novedad-cab{flex-direction:column}.novedad-version{white-space:normal}.novedad-acciones{display:grid;grid-template-columns:minmax(0,1fr);width:100%}}
