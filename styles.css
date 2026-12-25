@@ -75,7 +75,7 @@ footer{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;paddin
 .guide-callout p{color:var(--muted)}
 @media(max-width:1100px){.product-grid{grid-template-columns:1fr}.dot-zero-hero{grid-template-columns:1fr}.guide-callout{grid-template-columns:1fr}}
 
-/* Nuevo diseño de Dot en la navegación */
+/* Dot, dos ojos, en la navegación */
 .brand{display:inline-flex;align-items:center;gap:.55rem}.brand img{width:42px;height:42px;object-fit:cover;border-radius:50%;border:1px solid rgba(94,230,221,.65);box-shadow:0 0 18px rgba(94,230,221,.22);background:#101b3a}
 
 /* Móvil: sin recortes ni scroll horizontal */
@@ -99,3 +99,15 @@ img,video{max-width:100%}
  footer{flex-direction:column;padding:1.5rem 1rem}
 }
 @media(max-width:380px){.nav nav{grid-template-columns:repeat(2,minmax(0,1fr))}.section,.hero,.studio-hero{padding-left:.8rem;padding-right:.8rem}}
+
+/* Iconos de aplicación con Dot y Claves Privadas */
+.app-icono{width:76px;height:76px;border-radius:20px;border:1px solid rgba(242,193,78,.55);box-shadow:0 14px 34px rgba(0,0,0,.45);object-fit:cover;background:#101b3a}
+.app-icono.grande{width:128px;height:128px;border-radius:30px}
+.titulo-con-icono{display:flex;align-items:center;gap:1.1rem;flex-wrap:wrap}
+.titulo-con-icono .game-title{margin:0}
+.claves{background:radial-gradient(820px 440px at 85% 0,rgba(242,193,78,.16),transparent)}
+.claves .lead{max-width:50rem}
+.claves-preview{margin:2rem 0 0}
+.claves-preview img{width:100%;height:auto;border-radius:20px;border:1px solid rgba(242,193,78,.5);box-shadow:0 30px 80px rgba(0,0,0,.55);background:#050914}
+.claves-preview figcaption{color:var(--muted);padding:.8rem .2rem 0}
+@media(max-width:700px){.app-icono{width:64px;height:64px}.app-icono.grande{width:96px;height:96px;border-radius:24px}.titulo-con-icono{gap:.8rem}}
