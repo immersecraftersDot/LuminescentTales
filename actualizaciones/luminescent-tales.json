@@ -1,19 +1,19 @@
 {
   "juego": "luminescent-tales",
-  "beta": "7.2",
-  "version_codigo": 60,
-  "aviso": "Icono nuevo con Dot ante la puerta sellada y los cinco Pulsos, y aviso de actualización dentro del juego. Dot sigue ayudándote con las mecánicas, sin spoilers.",
+  "beta": "7.3",
+  "version_codigo": 61,
+  "aviso": "Primer evento del Altar activo: Fiesta del amanecer (Aurora). El Altar no revela los eventos sin activar y Dot te dice qué evento hay activo, sin spoilers. Instala encima conservando tu cuenta y tu personaje.",
   "android": {
-    "archivo": "luminescent-tales-7.2.apk",
-    "url": "https://serverdot.tail5b21c5.ts.net:10000/descargas/luminescent-tales-7.2.apk",
-    "bytes": 134207173,
-    "sha256": "0cbbfe599d5cb7d0af42efbf9376277462f58ed2a319441f5599402fb7a02b17"
+    "archivo": "luminescent-tales-7.3.apk",
+    "url": "https://serverdot.tail5b21c5.ts.net:10000/descargas/luminescent-tales-7.3.apk",
+    "bytes": 134211269,
+    "sha256": "d90fe2715972e950b0b9f846b32e079ca23192d1e3ed94b17a58a0862a514e67"
   },
   "windows": {
-    "archivo": "luminescent-tales-7.2-windows.zip",
-    "url": "https://serverdot.tail5b21c5.ts.net:10000/descargas/luminescent-tales-7.2-windows.zip",
-    "bytes": 117154034,
-    "sha256": "9fe53f4e066d800a0b78281e74c8a865bb2fdcf9072e2c1aff2f5325b8878162"
+    "archivo": "luminescent-tales-7.3-windows.zip",
+    "url": "https://serverdot.tail5b21c5.ts.net:10000/descargas/luminescent-tales-7.3-windows.zip",
+    "bytes": 117010881,
+    "sha256": "9934a3084524d4c8e2da355850806f7ddb8d4a8bd871d7a1608e2db36df207b1"
   },
   "copyright": "© 2026 ImmerseCrafters. Todos los derechos reservados",
   "fecha": "2026-12-25"
