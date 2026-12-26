@@ -1,8 +1,8 @@
 {
-  "versionCode": 30,
-  "versionName": "5.5",
-  "apkUrl": "https://serverdot.tail5b21c5.ts.net:10000/descargas/dot-zero-5.5.apk",
-  "sha256": "6473cc1ba804e2db99d899ca118063e0ed3deb78facfca7a7e626aa4b7aeefa2",
-  "notas": "Actualización sin salir de Dot Zero: si hay una versión nueva, el aviso aparece dentro de la aplicación, el APK se descarga ahí mismo y Android te pide confirmar la instalación encima conservando aprendizaje, diccionario, diario, logros y ajustes. Si Android pide permiso para instalar, al darlo y volver a Dot Zero la descarga continúa sola, sin ir a ninguna web. También reacciona a la hora real y aprende vuestras rutinas por asociación, con emociones claras en sus dos ojos cian. Internet solo se usa para comprobar la versión y descargar la actualización si la aceptas; lo que aprende se queda en tu móvil. Sin cuentas ni analíticas. © 2026 ImmerseCrafters. Todos los derechos reservados",
-  "fecha": "2026-12-25"
+  "versionCode": 31,
+  "versionName": "5.6",
+  "apkUrl": "https://serverdot.tail5b21c5.ts.net:10000/descargas/dot-zero-5.6.apk",
+  "sha256": "ec06cb21317bdc2ded5d8ffb4a25577e19ea368b8eb54e649ef9297d0d8e8cef",
+  "notas": "Novedad 5.6: la interfaz ahora en español o inglés, elige Español o English en Ajustes. Dot sigue aprendiendo desde cero, solo de ti, por repetición y asociación, sin palabras preparadas en ningún idioma. Actualización sin salir de Dot Zero: si hay una versión nueva, el aviso aparece dentro de la aplicación, el APK se descarga ahí mismo y Android te pide confirmar la instalación encima conservando aprendizaje, diccionario, diario, logros y ajustes, sin ir a ninguna web. Internet solo se usa para comprobar la versión y descargar la actualización si la aceptas; lo que aprende se queda en tu móvil. Sin cuentas ni analíticas. / New in 5.6: interface in Spanish or English, choose Español or English in Settings. Dot still learns from zero, only from you, with no pre-taught words in either language. Updates arrive inside the app, keeping its learning; what Dot learns stays on your phone. © 2026 ImmerseCrafters. Todos los derechos reservados",
+  "fecha": "2026-12-26"
 }

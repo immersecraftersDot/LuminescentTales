@@ -1,9 +1,9 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2",
-  "descarga": "https://serverdot.tail5b21c5.ts.net:10000/descargas/la-guerra-de-los-grimorios-1.2.apk",
-  "apkUrl": "https://serverdot.tail5b21c5.ts.net:10000/descargas/la-guerra-de-los-grimorios-1.2.apk",
-  "sha256": "b02b6d1fb95c694c14f02a483e40861042c9c08960009d131de79b9b35b3550c",
-  "notas": "Actualización sin salir de la app: aviso, descarga verificada e instalador dentro de La Guerra de los Grimorios, sin ir al navegador.",
-  "fecha": "2026-12-25"
+  "versionCode": 4,
+  "versionName": "1.3",
+  "descarga": "https://serverdot.tail5b21c5.ts.net:10000/descargas/la-guerra-de-los-grimorios-1.3.apk",
+  "apkUrl": "https://serverdot.tail5b21c5.ts.net:10000/descargas/la-guerra-de-los-grimorios-1.3.apk",
+  "sha256": "1913f1528fdf7c71fa9a4671db864ba0ec286a2fae6dae5f6564298a8f24b636",
+  "notas": "Novedad 1.3: ahora también en inglés, elige Español o English en Ajustes, en la web y en la app Android. Forma una Orden, manda tus tropas y rompe el Sello Arcano con el Heraldo del Grimorio; los mensajes de los jugadores se quedan tal como se escribieron. Actualización sin salir de la app: aviso, descarga verificada e instalador dentro de La Guerra de los Grimorios, sin ir al navegador ni a la web. / New in 1.3: English now available, choose Español or English in Settings, on the web and in the Android app. Player messages stay exactly as written. Android updates arrive inside the app.",
+  "fecha": "2026-12-26"
 }
