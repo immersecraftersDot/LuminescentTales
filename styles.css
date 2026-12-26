@@ -118,3 +118,20 @@ img,video{max-width:100%}
 .novedad-notas{color:var(--muted);margin:.6rem 0 0;overflow-wrap:anywhere}
 .novedad-acciones{margin:1.1rem 0 0}
 @media(max-width:700px){.novedad-cab{flex-direction:column}.novedad-version{white-space:normal}.novedad-acciones{display:grid;grid-template-columns:minmax(0,1fr);width:100%}}
+
+/* Panorámico: fondo y contenedores a todo el ancho, sin franjas negras laterales */
+@media(min-width:701px){
+ html{background:#11162b}
+ body{width:100%;min-height:100vh;background:radial-gradient(55vw 34rem at 8% -8%,rgba(51,36,94,.95),transparent 68%),radial-gradient(55vw 34rem at 92% -8%,rgba(51,36,94,.95),transparent 68%),radial-gradient(70vw 42rem at 50% 0,rgba(242,193,78,.10),transparent 70%),linear-gradient(90deg,#171d38 0,#0b0e1a 20%,#0b0e1a 80%,#171d38 100%)}
+ .nav,main,.hero,.studio-hero,.section,footer{width:100%;max-width:none;margin-left:0;margin-right:0}
+ .section{background:linear-gradient(90deg,rgba(58,65,102,.16),transparent 24%,transparent 76%,rgba(58,65,102,.16))}
+ .novedades-lista{width:100%;max-width:none}
+ .novedades .lead{max-width:72rem}
+}
+@media(min-width:1600px){
+ .nav{padding-left:clamp(3rem,4vw,6rem);padding-right:clamp(3rem,4vw,6rem)}
+ .hero,.studio-hero,.section,footer{padding-left:clamp(4rem,5vw,8rem);padding-right:clamp(4rem,5vw,8rem)}
+ .studio-emblem{width:min(100%,700px)}
+ .studio-hero .lead,.grimorios .lead,.dot-zero .lead{max-width:58rem}
+ .game-grid,.product-grid,.grid,.gallery-grid,.gallery-videos,.concept-grid{width:100%}
+}
