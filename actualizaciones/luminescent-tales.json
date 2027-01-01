@@ -1,20 +1,20 @@
 {
   "juego": "luminescent-tales",
-  "beta": "7.5",
-  "version_codigo": 63,
-  "aviso": "Novedad beta 7.5: Luminescent Tales ahora también en inglés, elige Español o English en Ajustes y explora Lumina, Reino de los Cinco Pulsos, con sus mazmorras y pueblos y la ayuda de Dot sin spoilers. Fiesta del amanecer sigue activa en el Altar. Actualización dentro del juego: descarga e instala la beta nueva sin salir a la web, con progreso y verificación, conservando tu cuenta y tu personaje. / New in beta 7.5: fully playable in English, choose Español or English in Settings. The Dawn Festival remains active at the Altar. Updates download and install inside the game, keeping your account and character.",
+  "beta": "7.6",
+  "version_codigo": 64,
+  "aviso": "Beta 7.6: solo se actualiza el aviso de derechos a © 2026–2027 ImmerseCrafters. Todos los derechos reservados. Sin funciones nuevas. / Beta 7.6: only the copyright notice is updated to © 2026–2027 ImmerseCrafters. All rights reserved. No new features. Instala encima conservando cuenta y personaje.",
   "android": {
-    "archivo": "luminescent-tales-7.5.apk",
-    "url": "https://serverdot.tail5b21c5.ts.net:10000/descargas/luminescent-tales-7.5.apk",
+    "archivo": "luminescent-tales-7.6.apk",
+    "url": "https://serverdot.tail5b21c5.ts.net:10000/descargas/luminescent-tales-7.6.apk",
     "bytes": 134399815,
-    "sha256": "161a74e926e70d8bd0c7ff4a5d336abbb317c26481d9df501d1cfa5db350165e"
+    "sha256": "4a7a38326b1330c5ac205bb9b7235ffa8bca09962da689697c5d1d18ba723585"
   },
   "windows": {
-    "archivo": "luminescent-tales-7.5-windows.zip",
-    "url": "https://serverdot.tail5b21c5.ts.net:10000/descargas/luminescent-tales-7.5-windows.zip",
-    "bytes": 117180763,
-    "sha256": "d9ad399c931a1cbbcacdcd0600462e7dd1d83021cf2be7459085fcc1f52d2d59"
+    "archivo": "luminescent-tales-7.6-windows.zip",
+    "url": "https://serverdot.tail5b21c5.ts.net:10000/descargas/luminescent-tales-7.6-windows.zip",
+    "bytes": 117324911,
+    "sha256": "242cdf0f3bf8340c774b8fd7f5fe92299e074eead7aa68436d510715b61e867a"
   },
-  "copyright": "© 2026 ImmerseCrafters. Todos los derechos reservados",
-  "fecha": "2026-12-26"
+  "copyright": "© 2026–2027 ImmerseCrafters. Todos los derechos reservados",
+  "fecha": "2027-01-01"
 }

@@ -1,8 +1,8 @@
 {
-  "versionCode": 31,
-  "versionName": "5.6",
-  "apkUrl": "https://serverdot.tail5b21c5.ts.net:10000/descargas/dot-zero-5.6.apk",
-  "sha256": "ec06cb21317bdc2ded5d8ffb4a25577e19ea368b8eb54e649ef9297d0d8e8cef",
-  "notas": "Novedad 5.6: la interfaz ahora en español o inglés, elige Español o English en Ajustes. Dot sigue aprendiendo desde cero, solo de ti, por repetición y asociación, sin palabras preparadas en ningún idioma. Actualización sin salir de Dot Zero: si hay una versión nueva, el aviso aparece dentro de la aplicación, el APK se descarga ahí mismo y Android te pide confirmar la instalación encima conservando aprendizaje, diccionario, diario, logros y ajustes, sin ir a ninguna web. Internet solo se usa para comprobar la versión y descargar la actualización si la aceptas; lo que aprende se queda en tu móvil. Sin cuentas ni analíticas. / New in 5.6: interface in Spanish or English, choose Español or English in Settings. Dot still learns from zero, only from you, with no pre-taught words in either language. Updates arrive inside the app, keeping its learning; what Dot learns stays on your phone. © 2026 ImmerseCrafters. Todos los derechos reservados",
-  "fecha": "2026-12-26"
+  "versionCode": 32,
+  "versionName": "5.7",
+  "apkUrl": "https://serverdot.tail5b21c5.ts.net:10000/descargas/dot-zero-5.7.apk",
+  "sha256": "24cff8f037592fe1fb28eb947727450ca32641f2576d6fc03f7aca12177157e9",
+  "notas": "Actualización menor: solo se actualiza el aviso de derechos a © 2026–2027 ImmerseCrafters. Todos los derechos reservados. Sin funciones nuevas. Se instala encima conservando aprendizaje, diccionario, diario, logros y ajustes. Internet solo se usa para comprobar la versión y descargar la actualización si la aceptas; lo que aprende se queda en tu móvil. Sin cuentas ni analíticas. / Minor update: only the copyright notice is updated to © 2026–2027 ImmerseCrafters. All rights reserved. No new features. It installs over the top, keeping learning, dictionary, diary, achievements and settings. The internet is only used to check the version and download the update if you accept it; what it learns stays on your phone. No accounts, no analytics.",
+  "fecha": "2027-01-01"
 }
